@@ -81,17 +81,17 @@ const minidampfbahn: CampsiteConfig = {
       {
         title: "Zehn ebene Stellplätze",
         text: "Der eingezäunte Platz bietet Raum für zehn Wohnmobile, überwiegend eben und mit Rasen bedeckt.",
-        image: { src: `${IMG}/stellplatz-1.webp`, alt: "Wohnmobile und Wohnwagen auf der Stellplatz-Wiese" },
+        image: { src: `${IMG}/stellplatz-1.webp`, alt: "Wohnmobile auf dem Stellplatz zur Minidampfbahn" },
       },
       {
         title: "Barrierefrei & eben",
         text: "Das ganze Areal ist barrierefrei angelegt — kurze, ebene Wege vom Mobil zu Park und Gaststätte.",
-        image: { src: `${IMG}/stellplatz-2.webp`, alt: "Ebener, barrierefreier Stellplatz am Erlebnispark" },
+        image: { src: `${IMG}/stellplatz-2.webp`, alt: "Zufahrt zum ebenen Stellplatz der Minidampfbahn" },
       },
       {
         title: "Ver- & Entsorgung",
         text: "Frischwasser, Strom, Grauwasser- und Chemie-WC-Entsorgung sowie WC mit Solardusche gehören dazu.",
-        image: { src: `${IMG}/stellplatz-3.webp`, alt: "Stellplatz mit Ver- und Entsorgung an der Minidampfbahn" },
+        image: { src: `${IMG}/stellplatz-3.webp`, alt: "Blick über den Stellplatz zum Erlebnispark der Minidampfbahn" },
       },
       {
         title: "Erlebnispark nebenan",
@@ -101,7 +101,7 @@ const minidampfbahn: CampsiteConfig = {
       {
         title: "50 Tiere zum Streicheln",
         text: "Rund ums barrierefreie Areal haben 50 Tiere ihr Zuhause — von Alpakas bis zum Bennet-Känguruh.",
-        image: { src: `${IMG}/alpakas.webp`, alt: "Alpakas im Streichelzoo der Minidampfbahn" },
+        image: { src: `${IMG}/alpakas.webp`, alt: "Drei Alpakas im Gehege der Minidampfbahn" },
       },
       {
         title: "Wirtshaus gleich nebenan",
@@ -152,7 +152,7 @@ const minidampfbahn: CampsiteConfig = {
       {
         title: "Renn-Tretauto-Park",
         text: "Auf 500 m² Wiese drehst du mit verschiedenen Tretfahrzeugen Runden — von 5 bis 99 Jahre.",
-        image: { src: `${IMG}/renn-tretauto.webp`, alt: "Familie mit Tretfahrzeugen im Renn-Tretauto-Park" },
+        image: { src: `${IMG}/renn-tretauto.webp`, alt: "Familien auf Tretfahrzeugen im Renn-Tretauto-Park" },
       },
       {
         title: "Mini-Weltkugel",
@@ -162,7 +162,7 @@ const minidampfbahn: CampsiteConfig = {
       {
         title: "Beerenzeile zum Naschen",
         text: "Ein langes Beet mit verschiedenen Beeren lädt zum Naschen direkt vom Strauch ein.",
-        image: { src: `${IMG}/beerenzeile.webp`, alt: "Kinder an der Beerenzeile zum Naschen" },
+        image: { src: `${IMG}/beerenzeile.webp`, alt: "Mädchen beim Naschen an der Beerenzeile im Erlebnispark" },
       },
       {
         title: "Schienenfahrrad",
@@ -198,8 +198,8 @@ const minidampfbahn: CampsiteConfig = {
     tag: "April bis Oktober",
     moreCount: 24,
     images: [
-      { src: `${IMG}/galerie-dampfbahn.webp`, alt: "Fahrgäste in der Minidampfbahn im Erlebnispark" },
-      { src: `${IMG}/galerie-alpaka.webp`, alt: "Alpaka am Streichelzoo der Minidampfbahn" },
+      { src: `${IMG}/galerie-dampfbahn.webp`, alt: "Echtdampflok mit Fahrgästen durch den Rundbogen im Erlebnispark" },
+      { src: `${IMG}/galerie-alpaka.webp`, alt: "Alpakas auf der Weide bei der Minidampfbahn" },
       { src: `${IMG}/galerie-gokart.webp`, alt: "Kinder auf der Elektro-Go-Kart-Bahn" },
       { src: `${IMG}/galerie-park.webp`, alt: "Blick über den Erlebnispark mit Spielgeräten" },
     ],
